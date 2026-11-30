@@ -1,0 +1,10 @@
+# Cloudflare Pages 项目配置：仓库根目录直接可部署
+name = "sky-cabin"
+pages_build_output_dir = "."
+compatibility_date = "2024-11-01"
+
+# KV 绑定：推荐在 Cloudflare 控制台 Pages 项目 → Settings → Bindings 里加（变量名 ARTICLES）。
+# 如果你用命令行 wrangler pages deploy 且希望用配置声明绑定，取消下面注释并填上 namespace id。
+# [[kv_namespaces]]
+# binding = "ARTICLES"
+# id = "在这里填 KV namespace 的 id"

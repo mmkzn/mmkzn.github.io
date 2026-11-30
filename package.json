@@ -1,0 +1,14 @@
+{
+  "name": "sky-cabin",
+  "version": "1.1.0",
+  "private": true,
+  "description": "棕空的小屋 · Cloudflare Pages 静态站 + Functions + KV 文章后台",
+  "scripts": {
+    "dev": "wrangler pages dev . --kv ARTICLES",
+    "deploy": "wrangler pages deploy . --project-name=sky-cabin",
+    "kv:create": "wrangler kv namespace create ARTICLES"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
